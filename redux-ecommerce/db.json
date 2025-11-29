@@ -1,0 +1,110 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "test@gmail.com",
+      "password": "123456",
+      "name": "Test User"
+    },
+    {
+      "id": "66b4",
+      "email": "elariz7@gmail.az",
+      "password": "elariz7",
+      "name": "Elariz Recebov",
+      "salutation": "Mr",
+      "firstName": "Elariz",
+      "lastName": "Recebov",
+      "dateOfBirth": "2002-04-08",
+      "createdAt": "2025-11-27T10:11:10.085Z"
+    },
+    {
+      "id": "3910",
+      "email": "elariz7@gmail.az",
+      "password": "elariz7",
+      "name": "Elariz Recebov",
+      "salutation": "Mr",
+      "firstName": "Elariz",
+      "lastName": "Recebov",
+      "dateOfBirth": "2002-04-08",
+      "createdAt": "2025-11-27T10:11:11.852Z"
+    },
+    {
+      "id": "6448",
+      "email": "elariz7@gmail.az",
+      "password": "elariz7",
+      "name": "Elariz Recebov",
+      "salutation": "Mr",
+      "firstName": "Elariz",
+      "lastName": "Recebov",
+      "dateOfBirth": "2002-08-08",
+      "createdAt": "2025-11-27T10:33:00.625Z"
+    },
+    {
+      "id": "5caf",
+      "email": "elariz7@gmail.az",
+      "password": "elariz7",
+      "name": "Elariz Recebov",
+      "salutation": "Mr",
+      "firstName": "Elariz",
+      "lastName": "Recebov",
+      "dateOfBirth": "2002-04-08",
+      "createdAt": "2025-11-27T10:42:45.886Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "JÄGERMEISTER CREWNECK",
+      "price": "€57.90",
+      "img": "https://cdn.shopify.com/s/files/1/0863/1710/5399/files/J_germeister_Crewneck_Front.png"
+    },
+    {
+      "id": "2",
+      "name": "WALDI T-SHIRT WHITE",
+      "price": "€34.90",
+      "img": "https://cdn.shopify.com/s/files/1/0863/1710/5399/files/JM_INT_CORE_Merchandise_T-Shirt_white_Waldi_front.png"
+    },
+    {
+      "id": "3",
+      "name": "ADDRESS BUCKET HAT",
+      "price": "€24.90",
+      "img": "https://cdn.shopify.com/s/files/1/0863/1710/5399/files/JM_INT_CORE_Merchandise_Bucket_Hat_Address_black_front.png"
+    },
+    {
+      "id": "4",
+      "name": "TRADITION HOODIE BLACK",
+      "price": "€59.90",
+      "img": "https://cdn.shopify.com/s/files/1/0863/1710/5399/files/JM_INT_CORE_Merchandise_Hoodie_black_Tradition_front.png?v=1759842388&width=1920&quality=75"
+    },
+    {
+      "id": "5",
+      "name": "JÄGERMEISTER JERSEY",
+      "price": "€49.90",
+      "img": "https://cdn.shopify.com/s/files/1/0863/1710/5399/files/DSC28548.png?v=1759837919&width=1080&quality=75"
+    },
+    {
+      "id": "6",
+      "name": "ICE COLD T-SHIRT ORANGE",
+      "price": "€29.90",
+      "img": "https://cdn.shopify.com/s/files/1/0863/1710/5399/files/JM_INT_CORE_Merchandise_T-Shirt_orange_ICS_back.png?v=1759842184&width=1920&quality=75"
+    },
+    {
+      "id": "7",
+      "name": "JÄGERMEISTER WHITE SOCKS",
+      "price": "€9.90",
+      "img": "https://cdn.shopify.com/s/files/1/0863/1710/5399/files/JM_INT_CORE_Merchandise_Socks_white.png?v=1759132964&width=1920&quality=75"
+    },
+    {
+      "id": "8",
+      "name": "JÄGERMEISTER MECHANIC SHIRT",
+      "price": "€49.90",
+      "img": "https://cdn.shopify.com/s/files/1/0863/1710/5399/files/Mechanic_Tee_White_Front.png?v=1759842354&width=1920&quality=75"
+    },
+    {
+      "id": "9",
+      "name": "RACING CAP BLACK",
+      "price": "€19.90",
+      "img": "https://cdn.shopify.com/s/files/1/0863/1710/5399/files/Racing_black_cap.webp?v=1759842208&width=1920&quality=75"
+    }
+  ]
+}
